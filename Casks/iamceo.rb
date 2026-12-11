@@ -1,6 +1,6 @@
 cask "iamceo" do
-  version "0.2.12"
-  sha256 "0daa4e16c097140b61a71b556a60b06260e9a64cc0a5f6c1d41ee0cf40d1f6fa"
+  version "0.2.13"
+  sha256 "fa584846663997268b4c741f71cdea47f275aab7e6d829506dd5cbd2c82124b5"
 
   url "https://github.com/yehsung/IAMCEO/releases/download/v#{version}/IAMCEO-#{version}-arm64.dmg"
   name "IAMCEO"
